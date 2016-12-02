@@ -9,3 +9,7 @@ After you have downloaded the project you can open it. Here you will see a netwo
 When the script is open just run it and wait for it to open. 
 
 !!! REMEMBER TO RUN THE SERVER BEFORE RUNNING THE CLIENT !!!
+
+When the client is running you will be asked to enter a username, and afterwards the ip-adress and port-number of the server you want to connect to. 
+
+After this you will be in a waiting position until enough players have connected.
